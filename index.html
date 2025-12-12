@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>HACKII 🇮🇳 — VIP PRNG Game</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="brand">HACKII <span class="flag">🇮🇳</span><span class="pill">VIP</span></header>
+  <main class="container">
+    <h1 class="title">PRNG Game</h1>
+
+    <div class="cards">
+      <div class="card number" id="numCard">-</div>
+      <div class="card size" id="sizeCard">-</div>
+      <div class="card color" id="colorCard">-</div>
+    </div>
+
+    <div class="notice" id="notice">Next lock in: <span id="countdown">60s</span></div>
+
+    <div class="controls">
+      <button id="startBtn">Start Round</button>
+      <label class="revealLabel"><input type="checkbox" id="autoStart" checked /> Auto restart</label>
+    </div>
+
+    <footer class="footer">Early preview at <strong>20s</strong> — final lock at <strong>00s</strong></footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

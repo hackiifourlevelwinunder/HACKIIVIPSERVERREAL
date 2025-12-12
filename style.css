@@ -1,0 +1,117 @@
+/* VIP dark neon theme - HACKII 🇮🇳 */
+:root{
+  --bg:#0b0b10;
+  --card:#0e0e12;
+  --neon1:#00ff99;
+  --neon2:#7b61ff;
+  --accent:#ffd166;
+  --muted:#cfcfd6;
+  --glass: rgba(255,255,255,0.04);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+  background: radial-gradient(1200px 600px at 10% 10%, #071025 0%, rgba(11,11,16,1) 25%, #050407 100%), var(--bg);
+  color:var(--muted);
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  padding:24px;
+}
+.brand{
+  position:fixed;
+  left:18px;
+  top:12px;
+  font-weight:700;
+  letter-spacing:1px;
+  color:var(--neon2);
+  text-shadow: 0 0 20px rgba(123,97,255,0.65);
+  font-size:18px;
+}
+.brand .pill{
+  background: linear-gradient(90deg,var(--neon1),var(--neon2));
+  padding:4px 8px;
+  color:#050407;
+  margin-left:8px;
+  border-radius:12px;
+  font-weight:800;
+  box-shadow:0 4px 18px rgba(0,0,0,0.6);
+  font-size:12px;
+}
+
+.container{
+  width:100%;
+  max-width:520px;
+  margin-top:68px;
+  text-align:center;
+  padding:26px;
+  border-radius:16px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  box-shadow: 0 8px 40px rgba(2,2,6,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+}
+.title{margin:6px 0 18px 0; font-size:18px; color:var(--accent); text-shadow:0 6px 18px rgba(255,209,102,0.06)}
+.cards{
+  display:flex;
+  gap:12px;
+  justify-content:center;
+  align-items:center;
+  margin-bottom:18px;
+}
+.card{
+  min-width:98px;
+  padding:18px 12px;
+  border-radius:8px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border:2px solid rgba(255,255,255,0.04);
+  font-weight:800;
+  font-size:22px;
+  color:var(--muted);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+  position:relative;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.card::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  border-radius:8px;
+  pointer-events:none;
+  mix-blend-mode:overlay;
+}
+.card.number{font-size:34px; width:110px;}
+.card.size{width:140px; font-size:20px;}
+.card.color{width:140px; font-size:20px;}
+
+.card.glow{
+  transform:translateY(-6px);
+  box-shadow: 0 18px 40px rgba(123,97,255,0.18), 0 8px 30px rgba(0,255,153,0.06);
+}
+
+.notice{margin-bottom:12px; color:var(--muted)}
+.controls{display:flex;gap:12px;justify-content:center;align-items:center;margin-bottom:10px}
+button{
+  background:linear-gradient(90deg,var(--neon2),var(--neon1));
+  border:none;
+  padding:10px 16px;
+  border-radius:10px;
+  color:#050407;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow:0 8px 30px rgba(123,97,255,0.16);
+}
+.revealLabel{font-size:13px;color:var(--muted)}
+.footer{font-size:13px;color:rgba(207,207,214,0.6); margin-top:6px}
+
+/* color styles for the color card */
+.color-green{background:linear-gradient(90deg,var(--neon1), rgba(255,255,255,0.02)); color:#012; border-color: rgba(0,255,153,0.12); text-shadow:0 6px 18px rgba(0,255,153,0.06)}
+.color-red{background:linear-gradient(90deg,#ff6b6b, rgba(255,255,255,0.02)); color:#210; border-color: rgba(255,107,107,0.14); text-shadow:0 6px 18px rgba(255,107,107,0.06)}
+.color-blue{background:linear-gradient(90deg,#61a0ff, rgba(255,255,255,0.02)); color:#021; border-color: rgba(97,160,255,0.12)}
+.color-yellow{background:linear-gradient(90deg,#ffd166, rgba(255,255,255,0.02)); color:#332; border-color: rgba(255,209,102,0.12)}
+
+@media(max-width:520px){
+  .cards{flex-direction:row; gap:8px}
+  .card{min-width:80px;padding:14px 8px}
+  .card.number{font-size:28px}
+}
